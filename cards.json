@@ -127,7 +127,7 @@
   {
    "id": "10004",
    "number": "CH-5629B",
-   "name": "启野智花",
+   "name": "啓野智花",
    "nameKana": "ともか",
    "type": "char",
    "attrs": [
@@ -154,7 +154,7 @@
    "special": "",
    "img": "img/10004.jpg",
    "expansion": "CBE1.0",
-   "sameNameGroup": "启野智花",
+   "sameNameGroup": "啓野智花",
    "restriction": "",
    "text": "不機嫌時 朝手キカラ1はタ一経て時まで特研命カ生てを失う。伸はリーントーNed. I.a....I.s.ILUSIRAIONI 来浦みわ.",
    "ap": 3,
@@ -10139,8 +10139,8 @@
   {
    "id": "10363",
    "number": "EV-0737",
-   "name": "図書部",
-   "nameKana": "としょぶ",
+   "name": "书部",
+   "nameKana": "",
    "type": "event",
    "attrs": [
     "star"
@@ -10159,7 +10159,7 @@
    "special": "",
    "img": "img/10363.jpg",
    "expansion": "",
-   "sameNameGroup": "図書部",
+   "sameNameGroup": "书部",
    "restriction": "",
    "text": "2体を横に置く。テッキをシャッフルする。Sr!OnraoGoS!（AoG） e.eyAA線親TTLUSIRAIKONIスキムラサチ"
   },
@@ -22244,8 +22244,8 @@
   {
    "id": "10803",
    "number": "EV-0357",
-   "name": "銃撃戦",
-   "nameKana": "じゅうげきせん",
+   "name": "统",
+   "nameKana": "",
    "type": "event",
    "attrs": [
     "moon",
@@ -22268,7 +22268,7 @@
    "special": "",
    "img": "img/10803.jpg",
    "expansion": "",
-   "sameNameGroup": "銃撃戦",
+   "sameNameGroup": "统",
    "restriction": "",
    "text": ""
   },
@@ -29015,8 +29015,8 @@
   {
    "id": "11051",
    "number": "EV-0137",
-   "name": "増殖",
-   "nameKana": "ぞうしょく",
+   "name": "增苑",
+   "nameKana": "",
    "type": "event",
    "attrs": [
     "snow"
@@ -29035,7 +29035,7 @@
    "special": "",
    "img": "img/11051.jpg",
    "expansion": "",
-   "sameNameGroup": "増殖",
+   "sameNameGroup": "增苑",
    "restriction": "",
    "text": "シキをシャッフルする。そのカードを自分の山に置く。いeRAAeTauAIUSIRATION/ゆうろOuy oook waor mtsoone vew aucusrto ayn recota."
   },
@@ -32627,8 +32627,8 @@
   {
    "id": "11184",
    "number": "EV-0019",
-   "name": "浄化の炎",
-   "nameKana": "じょうかのほのお",
+   "name": "净",
+   "nameKana": "",
    "type": "event",
    "attrs": [
     "sky"
@@ -32647,7 +32647,7 @@
    "special": "",
    "img": "img/11184.jpg",
    "expansion": "",
-   "sameNameGroup": "浄化の炎",
+   "sameNameGroup": "净",
    "restriction": "",
    "text": "う全てを持ち主の手札に入れる。LUsotwroh.tLuSirAtONi psろ..."
   },
@@ -34978,7 +34978,7 @@
   {
    "id": "11261",
    "number": "CH-5629",
-   "name": "启野智花",
+   "name": "啓野智花",
    "nameKana": "ともか",
    "type": "char",
    "attrs": [
@@ -35005,7 +35005,7 @@
    "special": "",
    "img": "img/11261.jpg",
    "expansion": "CBE1.0",
-   "sameNameGroup": "启野智花",
+   "sameNameGroup": "啓野智花",
    "restriction": "",
    "text": "不機嫌 手十力ラ1十タ一経て時まで特研付カ全てを失ういはソーントーNed. I.as...I.s.IELOSIRAIONI 来浦みわ.",
    "ap": 3,
@@ -60347,8 +60347,8 @@
   {
    "id": "11935",
    "number": "CH-5123",
-   "name": "紅葉",
-   "nameKana": "もみじ",
+   "name": "红菜",
+   "nameKana": "",
    "type": "char",
    "attrs": [
     "flower"
@@ -60374,7 +60374,7 @@
    "special": "",
    "img": "img/11935.jpg",
    "expansion": "",
-   "sameNameGroup": "紅葉",
+   "sameNameGroup": "红菜",
    "restriction": "",
    "text": "味方キャラ1体をゲームから取り除く。取Nwhirinooitwap]キャラo閉合、目分oデッ 、キからリ煎ドローする。（コターンに1ロま大C便用町でNaN.aTNLOSIRATIONI 有f塚",
    "ap": 3,
@@ -118905,8 +118905,8 @@
   {
    "id": "13507",
    "number": "CH-4102",
-   "name": "竜胆棗",
-   "nameKana": "りんどうなつめ",
+   "name": "电胆",
+   "nameKana": "",
    "type": "char",
    "attrs": [
     "sky"
@@ -118932,7 +118932,7 @@
    "special": "",
    "img": "img/13507.jpg",
    "expansion": "",
-   "sameNameGroup": "竜胆棗",
+   "sameNameGroup": "电胆",
    "restriction": "",
    "text": "国代カ一子イアソズ彼イ成ギパト元ま加中アラを持ち主の手ポに入れる。ビくヘわれるデッキを２以彼楽する。との持外川は天して茶このキャうは刊番号の回ミキャラとは開に４収ーAWOALLOSIRATIONI上谷藤A",
    "ap": 0,
@@ -226213,8 +226213,8 @@
   {
    "id": "16387",
    "number": "CH-2253",
-   "name": "呂蒙・亜莎",
-   "nameKana": "りょもうあしゃ",
+   "name": "吕蒙亚莎",
+   "nameKana": "",
    "type": "char",
    "attrs": [
     "moon"
@@ -226240,7 +226240,7 @@
    "special": "",
    "img": "img/16387.jpg",
    "expansion": "",
-   "sameNameGroup": "呂蒙・亜莎",
+   "sameNameGroup": "吕蒙亚莎",
    "restriction": "",
    "text": "Wい使O一彼を好さな枚奴位び、膜に留く。テッキをシャッしー、フルメる。ビのカードを破楽でる。破来したしー叔ぬたの、自分のアツキを１取価継する。ー・そAA小条上KLLOSIRAIONI谷川原S",
    "ap": 2,
@@ -271163,8 +271163,8 @@
   {
    "id": "17580",
    "number": "CH-1440",
-   "name": "熊沢チヨ",
-   "nameKana": "くまざわちよ",
+   "name": "钱子",
+   "nameKana": "",
    "type": "char",
    "attrs": [
     "star"
@@ -271190,7 +271190,7 @@
    "special": "",
    "img": "img/17580.jpg",
    "expansion": "",
-   "sameNameGroup": "熊沢チヨ",
+   "sameNameGroup": "钱子",
    "restriction": "",
    "text": "相手のデッ枚す自分のツNwLLOSIRAIONIかはらゃ",
    "ap": 1,
@@ -283954,8 +283954,8 @@
   {
    "id": "17920",
    "number": "CH-1189",
-   "name": "遠坂凛",
-   "nameKana": "えんさかりん",
+   "name": "饭",
+   "nameKana": "",
    "type": "char",
    "attrs": [
     "sky",
@@ -283985,7 +283985,7 @@
    "special": "",
    "img": "img/17920.jpg",
    "expansion": "",
-   "sameNameGroup": "遠坂凛",
+   "sameNameGroup": "饭",
    "restriction": "",
    "text": "自タ一ン中に使用するする。破棄したカードこーの居性の数たけ、明手のデッキを般破系ーーする（1ターンに山ロまで使用町能）し彼太開正飛成はに数えよせん。ってどきCSACTUUSIRATIONI有f昭",
    "ap": 3,
@@ -288491,8 +288491,8 @@
   {
    "id": "18041",
    "number": "CH-1100",
-   "name": "傾国",
-   "nameKana": "けいこく",
+   "name": "倾国",
+   "nameKana": "",
    "type": "char",
    "attrs": [
     "star"
@@ -288518,7 +288518,7 @@
    "special": "",
    "img": "img/18041.jpg",
    "expansion": "",
-   "sameNameGroup": "傾国",
+   "sameNameGroup": "倾国",
    "restriction": "",
    "text": "このキャラが日したとき、相手のデッキN いする、このキやうが目分の場を離れたとき、自分のテツキを！０枚破衆し、このキャラを私ゲームがら取り除く。そAS（TLUSIRATONITかすみAT",
    "ap": 0,
@@ -306326,8 +306326,8 @@
   {
    "id": "18520",
    "number": "CH-0755",
-   "name": "時雨亜沙",
-   "nameKana": "しぐれあさ",
+   "name": "时雨亚沙",
+   "nameKana": "",
    "type": "char",
    "attrs": [
     "sun"
@@ -306353,7 +306353,7 @@
    "special": "",
    "img": "img/18520.jpg",
    "expansion": "L1.0",
-   "sameNameGroup": "時雨亜沙",
+   "sameNameGroup": "时雨亚沙",
    "restriction": "",
    "text": "魔力放出したとき自分のゴ箱のにものう1仲を使用代信を支私この王やのース、に勝授した空さ味前うイールドに登場する。しー妻このカードは制番号の同色力ヨドとは制にイーデッキに４叔まと入れることがとさる。てつきA.ATW..IILOSIRATIONIユキラ",
    "ap": 3,
