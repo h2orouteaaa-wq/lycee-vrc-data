@@ -4,8 +4,8 @@
   {
    "id": "10001",
    "number": "CH-5674",
-   "name": "神尾銀",
-   "nameKana": "かみおぎん",
+   "name": "神尾観鈴",
+   "nameKana": "かみおかんすず",
    "type": "char",
    "attrs": [
     "moon",
@@ -16,7 +16,7 @@
    ],
    "ex": 2,
    "cost": {
-    "snow": 1,
+    "snow": 0,
     "moon": 1,
     "flower": 1,
     "sky": 1,
@@ -35,8 +35,8 @@
    "special": "",
    "img": "img/10001.jpg",
    "expansion": "",
-   "sameNameGroup": "神尾銀",
-   "restriction": "",
+   "sameNameGroup": "神尾観鈴",
+   "restriction": "Version VisualArt's(VA)",
    "text": "分はゲムに勝利する",
    "ap": 2,
    "dp": 2,
@@ -62787,8 +62787,8 @@
   {
    "id": "12000",
    "number": "CH-5076",
-   "name": "葉月舉名",
-   "nameKana": "はづきこぶしめい",
+   "name": "葉月翠名",
+   "nameKana": "はづきすいめい",
    "type": "char",
    "attrs": [
     "moon"
@@ -62814,7 +62814,7 @@
    "special": "",
    "img": "img/12000.jpg",
    "expansion": "",
-   "sameNameGroup": "葉月舉名",
+   "sameNameGroup": "葉月翠名",
    "restriction": "",
    "text": "タ一中にすアッスの数に1するー（エターンに1ロまで使用町館）ーリーニタAITSLOSIRATIONI木場昭王",
    "ap": 1,
@@ -73401,8 +73401,8 @@
   {
    "id": "12283",
    "number": "CH-4892",
-   "name": "南樣M虎子",
-   "nameKana": "みなみざまMこじ",
+   "name": "南條・M・虎子",
+   "nameKana": "なんじょう・M・こじ",
    "type": "char",
    "attrs": [
     "sun"
@@ -73428,7 +73428,7 @@
    "special": "",
    "img": "img/12283.jpg",
    "expansion": "",
-   "sameNameGroup": "南樣M虎子",
+   "sameNameGroup": "南條・M・虎子",
    "restriction": "",
    "text": "ーこの生ャうの攻照しているバトル中にほ用でするいて対彼まやうはり出使力全てな失う、失った取だけ、て",
    "ap": 3,
@@ -100038,8 +100038,8 @@
   {
    "id": "13000",
    "number": "CH-4418K",
-   "name": "劉俏桃香",
-   "nameKana": "りゅうかおり",
+   "name": "劉備・桃香",
+   "nameKana": "りゅうび・ももか",
    "type": "char",
    "attrs": [
     "flower"
@@ -100065,7 +100065,7 @@
    "special": "",
    "img": "img/13000.jpg",
    "expansion": "",
-   "sameNameGroup": "劉俏桃香",
+   "sameNameGroup": "劉備・桃香",
    "restriction": "",
    "text": "癒しおっばい君主との彼、ラはミＰキのする、目分の当ミ新のカードをうンし彼ージムにるパ、持ちキのテツ去の一驚びにきくことがしス。ことどめ。いキやつにつざょ出まと湖は山）い（つ）NNAAALA.CAEILILUSTRATIONTHAA太R BLITZ gOig NUAoe inEAPANI Ver.NExtoNg.O......go.",
    "ap": 0,
@@ -137227,8 +137227,8 @@
   {
    "id": "14000",
    "number": "CH-3837",
-   "name": "霧島乃香",
-   "nameKana": "きりしまのかおり",
+   "name": "霧島乃々香",
+   "nameKana": "きりしまの々かおり",
    "type": "char",
    "attrs": [
     "moon"
@@ -137254,7 +137254,7 @@
    "special": "",
    "img": "img/14000.jpg",
    "expansion": "",
-   "sameNameGroup": "霧島乃香",
+   "sameNameGroup": "霧島乃々香",
    "restriction": "",
    "text": "自分のデツから1枚ドローする。次の相手ターン明船時、ヨ分の手心を生て破索する。のタンにロまと使用副たトャラとは0イ彼食ス的までデい中はれるたとができるよ河て彼AW総AILLOSIRATIONI上谷真",
    "ap": 2,
